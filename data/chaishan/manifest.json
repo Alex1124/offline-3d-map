@@ -1,0 +1,1026 @@
+{
+ "packId": "chaishan",
+ "name": "高雄柴山（壽山）示範區",
+ "version": "0.1.0",
+ "created": "2026-12-14T12:55:10+0000",
+ "bbox": {
+  "west": 120.24,
+  "south": 22.61,
+  "east": 120.29,
+  "north": 22.69
+ },
+ "center": [
+  120.264,
+  22.65
+ ],
+ "zooms": [
+  12,
+  15
+ ],
+ "waterModel": {
+  "version": "chaishan-0.1",
+  "validated": false,
+  "displayMode": "grade",
+  "note": "未通過規格第 8 章實地驗證門檻，只顯示高/中/低分級，不顯示百分比"
+ },
+ "sources": [
+  {
+   "name": "OpenStreetMap",
+   "license": "ODbL 1.0",
+   "attribution": "© OpenStreetMap contributors",
+   "obtained": "Overpass API 擷取，OSM 資料時間 2026-12-14T12:48:03Z",
+   "use": "步道/路網/POI/水系/三角點標記"
+  },
+  {
+   "name": "內政部國土測繪中心 臺灣通用電子地圖 EMAP5_OPENDATA",
+   "license": "政府資料開放授權條款-第1版",
+   "attribution": "© 內政部國土測繪中心",
+   "obtained": "WMTS 圖磚 z12–15（比例尺小於 1/18000 開放資料版）",
+   "use": "離線底圖"
+  },
+  {
+   "name": "AWS Terrain Tiles (Mapzen Terrarium)",
+   "license": "各來源授權（SRTM/GMTED2010/ETOPO1 等，需標示）",
+   "attribution": "Terrain Tiles by Mapzen; SRTM/GMTED2010 courtesy USGS; ETOPO1 NOAA",
+   "obtained": "Terrarium PNG 圖磚 z12–15",
+   "use": "3D 地形/高程估算/水源匯流模型"
+  }
+ ],
+ "counts": {
+  "triangulation": 34,
+  "comm": 37,
+  "water": 30,
+  "waterKnown": 16,
+  "safety": 30,
+  "routingNodes": 23108,
+  "routingEdges": 26264,
+  "places": 71,
+  "basemapFeatures": 5338
+ },
+ "tiles": {
+  "base": {
+   "tiles": 77,
+   "ok": 77,
+   "bytes": 1388429
+  },
+  "dem": {
+   "tiles": 77,
+   "ok": 77,
+   "bytes": 3673377
+  }
+ },
+ "files": {
+  "poi.geojson": {
+   "bytes": 34281,
+   "sha256": "83ed013f88b38d1558d44a1244735b970f73840c5a5841c7338e5a5f97447364"
+  },
+  "basemap.geojson": {
+   "bytes": 1571596,
+   "sha256": "2562ce335f9fd63bbb49a6d3fede3218ddb9f7e03d4f906f47cd6bba333355c1"
+  },
+  "routing.json": {
+   "bytes": 5566010,
+   "sha256": "dc07473e63519fec9147c98a5dd57cbc7c6efac6b4e8219b8e0cb3055f0514b7"
+  },
+  "water.json": {
+   "bytes": 6745,
+   "sha256": "d31da7408d564f32b05a6599073edfea46b43cf8abdb2468feb8620a01feaa17"
+  }
+ },
+ "tileFiles": [
+  {
+   "path": "tiles/base/12/3416/1782.jpg",
+   "bytes": 36006,
+   "sha256": "dc365c56e6f74fba185bd039a735f26326cd13e89d8e8b715714193250e3a259",
+   "encodedPath": "tiles/base/12/3416/1782.jpg.b64"
+  },
+  {
+   "path": "tiles/base/12/3416/1783.jpg",
+   "bytes": 41880,
+   "sha256": "ba76efb8764c2617169f2e326a231891d3a13fb717ab373331d515fcde35084f",
+   "encodedPath": "tiles/base/12/3416/1783.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6832/3565.jpg",
+   "bytes": 14965,
+   "sha256": "bb64da58a16d5266a24d408c1484486579d8a98ac08fa76c2e6435cf86a43f30",
+   "encodedPath": "tiles/base/13/6832/3565.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6832/3566.jpg",
+   "bytes": 16122,
+   "sha256": "3ebd6924b157e154536ad2d954cf7de012f3c6dfafc8730fd76f9c658c56743d",
+   "encodedPath": "tiles/base/13/6832/3566.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6832/3567.jpg",
+   "bytes": 19962,
+   "sha256": "01850847fc24a381b58bb42f888864b4b54ecd073bfbf1a273236f9b181144df",
+   "encodedPath": "tiles/base/13/6832/3567.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6833/3565.jpg",
+   "bytes": 29862,
+   "sha256": "524c2705623219b0e5543fa970172783bf4a90e5dcc2d1ca639b5c9cf2f64f9e",
+   "encodedPath": "tiles/base/13/6833/3565.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6833/3566.jpg",
+   "bytes": 38491,
+   "sha256": "519877823eae19f53ed96d5c801203d98852587d268690baadc8006ee780e272",
+   "encodedPath": "tiles/base/13/6833/3566.jpg.b64"
+  },
+  {
+   "path": "tiles/base/13/6833/3567.jpg",
+   "bytes": 45049,
+   "sha256": "3815f42558380c8f50622d03239c189c840d944ef4125f817f83af76857786b1",
+   "encodedPath": "tiles/base/13/6833/3567.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13664/7131.jpg",
+   "bytes": 3965,
+   "sha256": "5caa5e60f1f9700993aa818e8bf596fcdc090920b9b90f5e5e477d453c543e27",
+   "encodedPath": "tiles/base/14/13664/7131.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13664/7132.jpg",
+   "bytes": 6420,
+   "sha256": "d43a2f5481656de123fd444ab431553ea47b1b6063ca1416d9fcde6d67815889",
+   "encodedPath": "tiles/base/14/13664/7132.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13664/7133.jpg",
+   "bytes": 7480,
+   "sha256": "173c2c73e0ff1da0b9d2bb2795f835734a6bc84f3815cb1b861663ff1e4d44a7",
+   "encodedPath": "tiles/base/14/13664/7133.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13664/7134.jpg",
+   "bytes": 2626,
+   "sha256": "f9597804f992a02138f441dafec83750a78ac0b90cdc6e4ba6d209b912a16684",
+   "encodedPath": "tiles/base/14/13664/7134.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13664/7135.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/14/13664/7135.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13665/7131.jpg",
+   "bytes": 13054,
+   "sha256": "81fbc8b22d8ebf8110f733759e808f218d54fe88e005d7a2c31ddf3fdc2d3fed",
+   "encodedPath": "tiles/base/14/13665/7131.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13665/7132.jpg",
+   "bytes": 14101,
+   "sha256": "e482d592c34a41977ded5b2cffa1f4fee05a47d63af4871e84ccdec317805444",
+   "encodedPath": "tiles/base/14/13665/7132.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13665/7133.jpg",
+   "bytes": 16581,
+   "sha256": "10c6245e6e3a44acc94229c77cf4e6683cac50d38aba1f64ed44b6c7256d373d",
+   "encodedPath": "tiles/base/14/13665/7133.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13665/7134.jpg",
+   "bytes": 29815,
+   "sha256": "791d5e236b3909888292da0371ec4b9cb5f47b4141a8c419b57b970f32bdf5b5",
+   "encodedPath": "tiles/base/14/13665/7134.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13665/7135.jpg",
+   "bytes": 20414,
+   "sha256": "53e6b26fe5de2001e8cf7624c3b623448dd8b9b6acf8fbafe492161936c31963",
+   "encodedPath": "tiles/base/14/13665/7135.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13666/7131.jpg",
+   "bytes": 24818,
+   "sha256": "cea852a387c2f8f25639529ac8bd57ea8854e5257960aa963e6ca8fe4ab024e9",
+   "encodedPath": "tiles/base/14/13666/7131.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13666/7132.jpg",
+   "bytes": 34515,
+   "sha256": "6d7b83b2bb05c7c295b5a3a00413527e360c820c47f40d5422704d6f4d72c221",
+   "encodedPath": "tiles/base/14/13666/7132.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13666/7133.jpg",
+   "bytes": 37534,
+   "sha256": "c1c96b10fdbe491bb2e6a999838969dbe86b5ef2b26e0627539e0012f23b2dd6",
+   "encodedPath": "tiles/base/14/13666/7133.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13666/7134.jpg",
+   "bytes": 42661,
+   "sha256": "307a6fc6ed8eb2824df91a742d6c0e8e10669f81e36c2d8acb99f0ea41cfefa5",
+   "encodedPath": "tiles/base/14/13666/7134.jpg.b64"
+  },
+  {
+   "path": "tiles/base/14/13666/7135.jpg",
+   "bytes": 35023,
+   "sha256": "98f031d9e4d868081bed56c03691b237fcb9275b2353d039a79980f8cb5c1d2a",
+   "encodedPath": "tiles/base/14/13666/7135.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14262.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14263.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14264.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14265.jpg",
+   "bytes": 2890,
+   "sha256": "4758f3632625075a173b1f01185047afffaa224beabd4a55701688a246b1252f",
+   "encodedPath": "tiles/base/15/27328/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14266.jpg",
+   "bytes": 2909,
+   "sha256": "6d9840fc4e3cccbed6be8a43117055b150109b77408d6ebd81d778c3e35707a3",
+   "encodedPath": "tiles/base/15/27328/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14267.jpg",
+   "bytes": 2433,
+   "sha256": "540f534136dd5442476eddd73e043bc7029161c171eb507e6282b29d1c8ac7c4",
+   "encodedPath": "tiles/base/15/27328/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14268.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14269.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27328/14270.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27328/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14262.jpg",
+   "bytes": 5674,
+   "sha256": "4ace3401cb37f3c76f2e15f5e09dac54c6882de6cde12abedb620462d7dfa076",
+   "encodedPath": "tiles/base/15/27329/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14263.jpg",
+   "bytes": 2564,
+   "sha256": "c446012ed46f291d81288f845fff7b385c6fec9263c74fb684e5fc5f8fcf8c32",
+   "encodedPath": "tiles/base/15/27329/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14264.jpg",
+   "bytes": 5160,
+   "sha256": "5bc2f47b42e28d9ca0c18f4db802e53a38686201d3dc989d143534756d72ec40",
+   "encodedPath": "tiles/base/15/27329/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14265.jpg",
+   "bytes": 8352,
+   "sha256": "c510b566d8315a4af482ea8d0b6af9fc86d12fe0377431ebcf3566172ff1027b",
+   "encodedPath": "tiles/base/15/27329/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14266.jpg",
+   "bytes": 9058,
+   "sha256": "c1182d7baaa99c6fb25176bb9959ab2be85e95a971a528da913c337e4b1c7b23",
+   "encodedPath": "tiles/base/15/27329/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14267.jpg",
+   "bytes": 7701,
+   "sha256": "f43d02ba5dfd69036c2c7275846a07fd9f9f07fefd145123985d67ac4c557093",
+   "encodedPath": "tiles/base/15/27329/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14268.jpg",
+   "bytes": 2567,
+   "sha256": "cfbec33ae12f1ae2239e713a10e8b8c97722f199bb3ba9a046a444508bbe4f6c",
+   "encodedPath": "tiles/base/15/27329/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14269.jpg",
+   "bytes": 2641,
+   "sha256": "8da07a455a64f56d32f516c5ccec349cdbe82df0efc0f3044467c588fd984494",
+   "encodedPath": "tiles/base/15/27329/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27329/14270.jpg",
+   "bytes": 2421,
+   "sha256": "50456d0c7f43c23ba1f29b8c20f58b56017515b1b2a357ae383e7a35ad029c47",
+   "encodedPath": "tiles/base/15/27329/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14262.jpg",
+   "bytes": 12040,
+   "sha256": "54c3734d7f8489694b115936676fbe839b6ef3e13809963bc678df9bcfeaa467",
+   "encodedPath": "tiles/base/15/27330/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14263.jpg",
+   "bytes": 6816,
+   "sha256": "a5f6d202eab39a13c961634d7c373f69d47348dc574f9c37303290c3dfc8711f",
+   "encodedPath": "tiles/base/15/27330/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14264.jpg",
+   "bytes": 12287,
+   "sha256": "6263688a1a61fa1e42b2232e18639aa13e312d53d076b8c02ba5eeafd7f2afc8",
+   "encodedPath": "tiles/base/15/27330/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14265.jpg",
+   "bytes": 7156,
+   "sha256": "7bf67b095d87c3133328f5a09f71682640d08f9d95d4c83e42736a7766d23029",
+   "encodedPath": "tiles/base/15/27330/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14266.jpg",
+   "bytes": 6328,
+   "sha256": "8f17b4e4f2af3cd644811522ae49b2f0daab7a9f973c8db0eeed7829f5066305",
+   "encodedPath": "tiles/base/15/27330/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14267.jpg",
+   "bytes": 10095,
+   "sha256": "d586aa7206bcfd54c683e5c3ece7030585aafabace7c5657397b5890c2bdace9",
+   "encodedPath": "tiles/base/15/27330/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14268.jpg",
+   "bytes": 12816,
+   "sha256": "066a91a2e8a6ad031a107388057d2c2dff52a46b4820b9d32a50648cbfdf20a3",
+   "encodedPath": "tiles/base/15/27330/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14269.jpg",
+   "bytes": 21536,
+   "sha256": "d1d5e836f0bc1bc2a99a538665ed3ae0844e87909186f4d5d8b3c5e4eb6222fc",
+   "encodedPath": "tiles/base/15/27330/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27330/14270.jpg",
+   "bytes": 10319,
+   "sha256": "6d3ebab0c9de374610405f5ed6c885dffe35ca1ae4a56689918887e191414861",
+   "encodedPath": "tiles/base/15/27330/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14262.jpg",
+   "bytes": 6238,
+   "sha256": "c54b855f7192075f3d1c0c687c607e3a5cd8e3cb20314e1bc25e0ef3d5491719",
+   "encodedPath": "tiles/base/15/27331/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14263.jpg",
+   "bytes": 7992,
+   "sha256": "35df5ef6138c27d283386d9fbaad9224f5d6a2b1ef99b52572e6bdcb60852593",
+   "encodedPath": "tiles/base/15/27331/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14264.jpg",
+   "bytes": 6495,
+   "sha256": "3c749aec5e4dfa6be0f8aac73dd46e4896a3b862afc6040351bdde4079ab9d70",
+   "encodedPath": "tiles/base/15/27331/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14265.jpg",
+   "bytes": 13119,
+   "sha256": "e66e70b6b5bde04cc29588f44890e50892d66c95c97f8e69231cb9f27a01e2fc",
+   "encodedPath": "tiles/base/15/27331/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14266.jpg",
+   "bytes": 17296,
+   "sha256": "990c47bcf06ff563944116b0ec5516fccf16c542baa7140a060495ed3a686417",
+   "encodedPath": "tiles/base/15/27331/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14267.jpg",
+   "bytes": 10234,
+   "sha256": "2e9e74d4af887f2bda524345e8418b3f95cd700393c6b6564fb2982ae1c4d4e9",
+   "encodedPath": "tiles/base/15/27331/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14268.jpg",
+   "bytes": 18199,
+   "sha256": "9ca0364e3929ae0bbc42c5701109d608c7f2ca595f29a7da3fbb1d5f6a8b0f64",
+   "encodedPath": "tiles/base/15/27331/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14269.jpg",
+   "bytes": 30858,
+   "sha256": "99993059798221500db8f3ea2a54081551c0881416535f949e9146a1285fb2f6",
+   "encodedPath": "tiles/base/15/27331/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27331/14270.jpg",
+   "bytes": 25973,
+   "sha256": "5027f30c7c3ee0b7b02a7d070288563fd2530e8b052e20499796a5062ff973de",
+   "encodedPath": "tiles/base/15/27331/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14262.jpg",
+   "bytes": 9066,
+   "sha256": "cfb13cf4d3fa942ff0d2d1baa6022f8b4eab58f158484d9af53101d6d4744062",
+   "encodedPath": "tiles/base/15/27332/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14263.jpg",
+   "bytes": 17866,
+   "sha256": "6d22e1bc855fb6612a7e3427f84d642e763794ac22ec3b409ccbc455c0d59b89",
+   "encodedPath": "tiles/base/15/27332/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14264.jpg",
+   "bytes": 25419,
+   "sha256": "cf3294102b76e52bda985ae7130bd22450be85dbb99426892a3cbc504eb2f592",
+   "encodedPath": "tiles/base/15/27332/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14265.jpg",
+   "bytes": 31086,
+   "sha256": "7bfe83d624995b255c0918bf0f1bfddb4157e9a79de077a5aeb6356a927a8f41",
+   "encodedPath": "tiles/base/15/27332/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14266.jpg",
+   "bytes": 37009,
+   "sha256": "4772bb00e69a7bd4253b8c33cbac67c63ba54144d897990dd72947934141b69a",
+   "encodedPath": "tiles/base/15/27332/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14267.jpg",
+   "bytes": 35299,
+   "sha256": "fa7742b0b6989d92bf3b5be51b3889f17200cef7cd837545a51f3dd9ad1899fa",
+   "encodedPath": "tiles/base/15/27332/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14268.jpg",
+   "bytes": 38838,
+   "sha256": "818afda8fe3b193408a4107e3a917cc1189568a4d3589d592bba51900e754e74",
+   "encodedPath": "tiles/base/15/27332/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14269.jpg",
+   "bytes": 40600,
+   "sha256": "cab30da6f0998ad31ec0524c7476364341be90a0c8ca9b2e9e6dafb47c53c1de",
+   "encodedPath": "tiles/base/15/27332/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27332/14270.jpg",
+   "bytes": 19279,
+   "sha256": "581346b410ca40019235aeb6f2ab967e82ce8f3c0a122c5633df7b8e3c34cf23",
+   "encodedPath": "tiles/base/15/27332/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14262.jpg",
+   "bytes": 27235,
+   "sha256": "125e2c65053c414fd6091ba5dd09c39e508c49820dc5f167adcd6255e046e365",
+   "encodedPath": "tiles/base/15/27333/14262.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14263.jpg",
+   "bytes": 31260,
+   "sha256": "b531821b5f1dba91e18f238281b0d3b5ee3b2737781bc521a4882b7718d041bc",
+   "encodedPath": "tiles/base/15/27333/14263.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14264.jpg",
+   "bytes": 33986,
+   "sha256": "b8ec221099e010cbb55820d722a1e55a164a6dd61c8cfdbd885eb7ecab1d4605",
+   "encodedPath": "tiles/base/15/27333/14264.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14265.jpg",
+   "bytes": 30952,
+   "sha256": "32eea9015b91898a68a118e7fce8ad92a2dbacb62cc4f608f60e8729abba58ba",
+   "encodedPath": "tiles/base/15/27333/14265.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14266.jpg",
+   "bytes": 31716,
+   "sha256": "34e89d97391c3e81f79ea45793f5f0b18679476b19120db573768e0a9da2b7c3",
+   "encodedPath": "tiles/base/15/27333/14266.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14267.jpg",
+   "bytes": 32291,
+   "sha256": "508e33ddb370273546fe3e7b4dccdae65c6f116ce6573d4a71a5f57e6c041bd0",
+   "encodedPath": "tiles/base/15/27333/14267.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14268.jpg",
+   "bytes": 37927,
+   "sha256": "85adca57c80c7bcaee9e284c261baf7158d1117c3122940688ba60a8a50745f5",
+   "encodedPath": "tiles/base/15/27333/14268.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14269.jpg",
+   "bytes": 38020,
+   "sha256": "5c6ded4da3863b1b94034690f693c47214e10163ac7abad363b3ec533ac4098e",
+   "encodedPath": "tiles/base/15/27333/14269.jpg.b64"
+  },
+  {
+   "path": "tiles/base/15/27333/14270.jpg",
+   "bytes": 32122,
+   "sha256": "1af7237d8357f310995293d554f0dc40597539bba9582ef2066c812470c52c60",
+   "encodedPath": "tiles/base/15/27333/14270.jpg.b64"
+  },
+  {
+   "path": "tiles/dem/12/3416/1782.png",
+   "bytes": 37379,
+   "sha256": "827a0ef847dbaf854cb90435a9f4f80d8f09fb766185533e99ba09f7268ee275",
+   "encodedPath": "tiles/dem/12/3416/1782.png.b64"
+  },
+  {
+   "path": "tiles/dem/12/3416/1783.png",
+   "bytes": 43139,
+   "sha256": "931f442f7d0289e8caa7dc2b0c3027a4ad8652081115c50594eed1df94b69ae5",
+   "encodedPath": "tiles/dem/12/3416/1783.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6832/3565.png",
+   "bytes": 22944,
+   "sha256": "0281d354a72bab4fba56a1cea60c7d01b0859c5efea698684175049918e6cd0b",
+   "encodedPath": "tiles/dem/13/6832/3565.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6832/3566.png",
+   "bytes": 35951,
+   "sha256": "346376f00f5e6035f7ad535e5748f4a153c625df123b218c86826d4561f8ff37",
+   "encodedPath": "tiles/dem/13/6832/3566.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6832/3567.png",
+   "bytes": 25314,
+   "sha256": "1f0920a4800106498d9ab1414b7256b407db70c425d0f78bf931c21e111d10d4",
+   "encodedPath": "tiles/dem/13/6832/3567.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6833/3565.png",
+   "bytes": 33015,
+   "sha256": "a0880c825e1f254f76b31119b6a9868631d308d140966540179c55ffd46073b3",
+   "encodedPath": "tiles/dem/13/6833/3565.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6833/3566.png",
+   "bytes": 30767,
+   "sha256": "3ac747ada35146fc154ab21b8f48592df3bed80f9a4bb6634ee9c4c17d34b596",
+   "encodedPath": "tiles/dem/13/6833/3566.png.b64"
+  },
+  {
+   "path": "tiles/dem/13/6833/3567.png",
+   "bytes": 42363,
+   "sha256": "dd84529097fd15a931a0d78c765d06fc1e77eb2f98e1d18efe50718e2063c758",
+   "encodedPath": "tiles/dem/13/6833/3567.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13664/7131.png",
+   "bytes": 1102,
+   "sha256": "5d317723c63240f75a3bc4144c778e3e148e7debd242c7fcfd10cc36c54e231b",
+   "encodedPath": "tiles/dem/14/13664/7131.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13664/7132.png",
+   "bytes": 33045,
+   "sha256": "873ba3ba3cbd40f6b9678317aa16f55821b00e10113dd025b445868b826ba295",
+   "encodedPath": "tiles/dem/14/13664/7132.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13664/7133.png",
+   "bytes": 37079,
+   "sha256": "a1c0017d662b72f4dcc4850b3636f6b0ee05653350ece3d2ccf166e6d27d4dba",
+   "encodedPath": "tiles/dem/14/13664/7133.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13664/7134.png",
+   "bytes": 4061,
+   "sha256": "13e53b169962da920a74d1a6c7ddb85f33d72421c354ff21a72c7bf90fe71f4a",
+   "encodedPath": "tiles/dem/14/13664/7134.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13664/7135.png",
+   "bytes": 1015,
+   "sha256": "4ab1e7d1e8d03d6e79ade706c905de5711a91734709853f7915a2596f3a1f049",
+   "encodedPath": "tiles/dem/14/13664/7135.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13665/7131.png",
+   "bytes": 55074,
+   "sha256": "27e12f2982c931f193b0646133b9626944bc595f5712445abb6b3abbb9909fe7",
+   "encodedPath": "tiles/dem/14/13665/7131.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13665/7132.png",
+   "bytes": 94886,
+   "sha256": "eb1eb40e21483f2faaa608fffc65190b1b7f0549e5388516cde8ac63e88b87d4",
+   "encodedPath": "tiles/dem/14/13665/7132.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13665/7133.png",
+   "bytes": 100565,
+   "sha256": "69371298791200ddcae22a0cfe31941fc37ea9f205c5236504ed87f98334a6c2",
+   "encodedPath": "tiles/dem/14/13665/7133.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13665/7134.png",
+   "bytes": 78799,
+   "sha256": "845baf43c8644acd3322a98f79eb3816cbaebfe02c927f404e64fd3fa04dce78",
+   "encodedPath": "tiles/dem/14/13665/7134.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13665/7135.png",
+   "bytes": 45824,
+   "sha256": "b68af0bc8c81e937ae4e0ed3027221a6f98e879544883d9843eed013e828baa8",
+   "encodedPath": "tiles/dem/14/13665/7135.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13666/7131.png",
+   "bytes": 79518,
+   "sha256": "50008c11e231936d21da61410e93f81e793819a23366203e8f05397a01bb48c0",
+   "encodedPath": "tiles/dem/14/13666/7131.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13666/7132.png",
+   "bytes": 86466,
+   "sha256": "48e50f63b9465505107ae95763d0e5101a0f680d33f5140523be686e4973b0e6",
+   "encodedPath": "tiles/dem/14/13666/7132.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13666/7133.png",
+   "bytes": 83227,
+   "sha256": "ea3cc0e045e40919f251aa14bffec13f52432bf94faec38d8ebe65c4bc199ae1",
+   "encodedPath": "tiles/dem/14/13666/7133.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13666/7134.png",
+   "bytes": 87915,
+   "sha256": "d52acfa592d0d2d2f76d06f806767fecbab4a4926551cb2d5293a4c246f7ac14",
+   "encodedPath": "tiles/dem/14/13666/7134.png.b64"
+  },
+  {
+   "path": "tiles/dem/14/13666/7135.png",
+   "bytes": 76347,
+   "sha256": "60086c21d32d06cfa13784ff6214ae45c1136a3c957f894439d4469c466efcc5",
+   "encodedPath": "tiles/dem/14/13666/7135.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14262.png",
+   "bytes": 757,
+   "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+   "encodedPath": "tiles/dem/15/27328/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14263.png",
+   "bytes": 757,
+   "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+   "encodedPath": "tiles/dem/15/27328/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14264.png",
+   "bytes": 1005,
+   "sha256": "4e39223b005caa14906a7dec48490df0aedf9d00f9cdc4e2a202767ea140ca70",
+   "encodedPath": "tiles/dem/15/27328/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14265.png",
+   "bytes": 4207,
+   "sha256": "4c3c84b42bf7b7809920200a1c38a7ce7b0581d0e85808f39efba73e9a80a826",
+   "encodedPath": "tiles/dem/15/27328/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14266.png",
+   "bytes": 5312,
+   "sha256": "246901550c798a16e602b7222f74d9135cc227629de950b69a461f79e58ff62f",
+   "encodedPath": "tiles/dem/15/27328/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14267.png",
+   "bytes": 1144,
+   "sha256": "805e5df29de10c6a0152310c78682298ac0fdd2d322ddbb3ee46eaef8b90df5f",
+   "encodedPath": "tiles/dem/15/27328/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14268.png",
+   "bytes": 757,
+   "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+   "encodedPath": "tiles/dem/15/27328/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14269.png",
+   "bytes": 757,
+   "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+   "encodedPath": "tiles/dem/15/27328/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27328/14270.png",
+   "bytes": 757,
+   "sha256": "4fcfdd8fbc702879e491242fc08d77e6305ca6c6847fb360c6e0994e40adf9bc",
+   "encodedPath": "tiles/dem/15/27328/14270.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14262.png",
+   "bytes": 833,
+   "sha256": "0c13e9e2fd351412ee2e7b9ffe0b9b8d4d67c35908467582a1d1d06fd175b8dd",
+   "encodedPath": "tiles/dem/15/27329/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14263.png",
+   "bytes": 1398,
+   "sha256": "2536d9ecbbf00886af971a39d030a35b2d04d819613ce3b47b02d8065582894a",
+   "encodedPath": "tiles/dem/15/27329/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14264.png",
+   "bytes": 27840,
+   "sha256": "5ff9508735b8f30a68ac8b0241a7e52414f1dd9d9b96883c0d99f454cef9920a",
+   "encodedPath": "tiles/dem/15/27329/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14265.png",
+   "bytes": 61817,
+   "sha256": "ecdbd790f020fb77353a4a77e77048e7e96b9f570b48689cbcb4e521f0842e20",
+   "encodedPath": "tiles/dem/15/27329/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14266.png",
+   "bytes": 60560,
+   "sha256": "65dccd5b315fbdbb82931e8fb3ddfce5eeb07b18149759a0f7275487c4aba05d",
+   "encodedPath": "tiles/dem/15/27329/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14267.png",
+   "bytes": 41016,
+   "sha256": "7cccec3d5dbc26729919dec38b16d0e3fd0439d3d01f0f4aeb2edc16d7f4bcf5",
+   "encodedPath": "tiles/dem/15/27329/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14268.png",
+   "bytes": 7700,
+   "sha256": "a88514ec6ab4af2f4a59ae2f836b2c32e6b659caf2dcc0e98433ee9ab72587b2",
+   "encodedPath": "tiles/dem/15/27329/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14269.png",
+   "bytes": 1001,
+   "sha256": "f9cb7c8632e2938683d9b17d0ff767b80b3330c7d6e5a5a4e28257cf37c92b02",
+   "encodedPath": "tiles/dem/15/27329/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27329/14270.png",
+   "bytes": 1259,
+   "sha256": "d0949c3f4072c08efb6784cc727834f808b9da9740dc83679b97a2cc493dc900",
+   "encodedPath": "tiles/dem/15/27329/14270.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14262.png",
+   "bytes": 23885,
+   "sha256": "8a192c90fe14455bd558426340bcf19a6fcb8cec91cbeefe719e8f94660ff47e",
+   "encodedPath": "tiles/dem/15/27330/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14263.png",
+   "bytes": 27914,
+   "sha256": "940dd71d8a5b79c33c17e651b5206cf177b226a6df2afbe7a0d9e7d69210c38b",
+   "encodedPath": "tiles/dem/15/27330/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14264.png",
+   "bytes": 69415,
+   "sha256": "5670733a4e9d2f000d9963d9d0d5bb00850b60d1e5dc7f305b305a065ce43646",
+   "encodedPath": "tiles/dem/15/27330/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14265.png",
+   "bytes": 80195,
+   "sha256": "598bfdc841550a887aa6476335af8954612d038d3484c51e1303f0581c82c093",
+   "encodedPath": "tiles/dem/15/27330/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14266.png",
+   "bytes": 84623,
+   "sha256": "2e00193550bc74da0ae6351ea1b9b8e5aa4fbf9d76dea289b003210e1fac25b7",
+   "encodedPath": "tiles/dem/15/27330/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14267.png",
+   "bytes": 88570,
+   "sha256": "c974a19e6f784ae0421931a6ea2fbba996b74e847bd1eaaac988b5c70662b607",
+   "encodedPath": "tiles/dem/15/27330/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14268.png",
+   "bytes": 61873,
+   "sha256": "8b0df4a819ca8b87a742815b94e80f39ef6df7d1ff564e6c54b8a3c7ddf6a341",
+   "encodedPath": "tiles/dem/15/27330/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14269.png",
+   "bytes": 40765,
+   "sha256": "e5503d2f261815d4103389d04d9f886a374fa6c82fb1a3897b60006bcae68ab8",
+   "encodedPath": "tiles/dem/15/27330/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27330/14270.png",
+   "bytes": 30630,
+   "sha256": "f7647470b1da4a3a7340c2bcb6baa1c693b4e1d80b112ce9d259455037224780",
+   "encodedPath": "tiles/dem/15/27330/14270.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14262.png",
+   "bytes": 49169,
+   "sha256": "623b6e1cbb320ee38b3346938ef29ce83f91b28bed68d78c0c09868cb2273d37",
+   "encodedPath": "tiles/dem/15/27331/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14263.png",
+   "bytes": 57020,
+   "sha256": "76887b65048ee043e9a5f5a4552ea94c6bc8f7a64835a372728d3cb8e76cb9ca",
+   "encodedPath": "tiles/dem/15/27331/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14264.png",
+   "bytes": 79214,
+   "sha256": "e6744ab3e7aa27c15db70922cb1bf24fbf8356dd74d5b4163800e428f59a84aa",
+   "encodedPath": "tiles/dem/15/27331/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14265.png",
+   "bytes": 73976,
+   "sha256": "1a25cd5c9a681827862a5b411a8d1047efc42a6516e8dfee352c05e3c465cf4b",
+   "encodedPath": "tiles/dem/15/27331/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14266.png",
+   "bytes": 77642,
+   "sha256": "3ae8ba588a17213f575518517da3a9607f6edc771b1e5af12219ac799bd886c7",
+   "encodedPath": "tiles/dem/15/27331/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14267.png",
+   "bytes": 80904,
+   "sha256": "4302ee9012fcf074bf1fce894527434b96eeb951f2b31bc79bd4077a6b502c13",
+   "encodedPath": "tiles/dem/15/27331/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14268.png",
+   "bytes": 80608,
+   "sha256": "a068ac07d4e08c4a03a01ea075e38f3259fd661ec9955079d8b1601707d17b10",
+   "encodedPath": "tiles/dem/15/27331/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14269.png",
+   "bytes": 55402,
+   "sha256": "b17629c8e211c18fbe1c063708d55168b837a38e8fd49eca647784e82b925820",
+   "encodedPath": "tiles/dem/15/27331/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27331/14270.png",
+   "bytes": 61416,
+   "sha256": "d474ccb1975c337b89d0e7514369d3de4c2280e035a261d2e2a74a476c0b019b",
+   "encodedPath": "tiles/dem/15/27331/14270.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14262.png",
+   "bytes": 63316,
+   "sha256": "545e88a982481c29bb3048fdfda4dea9eddbc62c1d5d17193b2d85b1467ce213",
+   "encodedPath": "tiles/dem/15/27332/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14263.png",
+   "bytes": 59361,
+   "sha256": "6b823428fb81ef7618f47e75f75b45246149d492105eabd39b9a7ebe56d86af9",
+   "encodedPath": "tiles/dem/15/27332/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14264.png",
+   "bytes": 73775,
+   "sha256": "bb2cacb4c707022577e6561783ad2f1461f39b3e88e1f10e86c6619f8eb44d52",
+   "encodedPath": "tiles/dem/15/27332/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14265.png",
+   "bytes": 60610,
+   "sha256": "193fd1fadaff89b50a2b1aaad64e780530576f9983dce6719478a45dc0df944b",
+   "encodedPath": "tiles/dem/15/27332/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14266.png",
+   "bytes": 64676,
+   "sha256": "b551d533be54a5188156b70632493285eeb841ef4a572149fcc332fb06e40eab",
+   "encodedPath": "tiles/dem/15/27332/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14267.png",
+   "bytes": 67533,
+   "sha256": "5cc05caf225c30acc15c4ea23a89a2ffd0b8d0478e62597a9e4878b18e6f77e3",
+   "encodedPath": "tiles/dem/15/27332/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14268.png",
+   "bytes": 71437,
+   "sha256": "dc2406d4b137d60f0b6d962bfcf60ed82713a24cf9a1b2a478dc7774abada1c2",
+   "encodedPath": "tiles/dem/15/27332/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14269.png",
+   "bytes": 63748,
+   "sha256": "8ca9e0b624e8ad00a198d8f6812138a83f373b2bdf4f58af2f1a1305357ac62c",
+   "encodedPath": "tiles/dem/15/27332/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27332/14270.png",
+   "bytes": 49676,
+   "sha256": "a0f4ae06cac55e61e98e62f6165bdc206b8d51b1c90d0061325a4ad7723ebbe9",
+   "encodedPath": "tiles/dem/15/27332/14270.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14262.png",
+   "bytes": 58233,
+   "sha256": "ba80551055aae04917db4d1a6391bcb49c1708a589e022dffdf517fb55c106d0",
+   "encodedPath": "tiles/dem/15/27333/14262.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14263.png",
+   "bytes": 58293,
+   "sha256": "ce933bb8425137ae6df6fb302867b538b90d8f4691cf5ec1afc3e7cfc387fbeb",
+   "encodedPath": "tiles/dem/15/27333/14263.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14264.png",
+   "bytes": 73188,
+   "sha256": "c388627e1787c13fdc0ab8b40e1e557e5b2e73d9ece5c066b24594eb94b1be6a",
+   "encodedPath": "tiles/dem/15/27333/14264.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14265.png",
+   "bytes": 65525,
+   "sha256": "5a2d7f97eb925b115e07b16b8a2bf4111148255f570d222c53c09fa29a4aa98a",
+   "encodedPath": "tiles/dem/15/27333/14265.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14266.png",
+   "bytes": 92762,
+   "sha256": "61401a1bcbce4c9579eb3fabcf9a5539c5c4a72ff7fe3d0d90217f400d669b09",
+   "encodedPath": "tiles/dem/15/27333/14266.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14267.png",
+   "bytes": 61560,
+   "sha256": "ce44f51f0f4fc493630e4ddf3235a788e80ff95964fd5787425bc8c6bf8fec84",
+   "encodedPath": "tiles/dem/15/27333/14267.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14268.png",
+   "bytes": 72597,
+   "sha256": "e8f068402a47b9ee64588be81f4361f2bf67e6d9e78a16d2b0f377d3ae64bf3a",
+   "encodedPath": "tiles/dem/15/27333/14268.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14269.png",
+   "bytes": 74844,
+   "sha256": "2415b4710e72f53d4e6e3d0fce35b6f8195651cf112b5ce90b10b23ecdaf6005",
+   "encodedPath": "tiles/dem/15/27333/14269.png.b64"
+  },
+  {
+   "path": "tiles/dem/15/27333/14270.png",
+   "bytes": 64350,
+   "sha256": "de2555adc8111658bc2709262540f4abd1d80b861a45a3aae491c7d050eb4cf9",
+   "encodedPath": "tiles/dem/15/27333/14270.png.b64"
+  }
+ ],
+ "totalBytes": 12240438,
+ "limitations": [
+  "三角點為 OSM 標記，非國土測繪中心官方控制點成果（官方成果需申請供應）",
+  "通訊點為地形/地標推估，非實測；NCC 基地台座標依法不公開",
+  "水源候選為地形匯流推估，未實地驗證；柴山石灰岩伏流、季節性強",
+  "DEM 為 SRTM 系 Terrarium 圖磚（約30m級），非內政部 20m DTM 官方高程",
+  "軍事管制區內路段已自路網排除（封閉段計數見 routing.closedSegs），實際管制範圍以現場公告為準",
+  "底圖圖磚最細 z15（開放資料版上限），放大後由向量圖層補足"
+ ],
+ "deploymentEncoding": "tiles stored as base64 text (.b64) for GitHub text push; decoded bytes identical, tileFiles sha256 refers to decoded tile"
+}
