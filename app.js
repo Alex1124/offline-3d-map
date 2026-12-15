@@ -27,7 +27,13 @@ async function loadPack() {
   const [manifest, poi, routing, water] = await Promise.all([
     fetch(PACK + 'manifest.json').then(r => { if (!r.ok) throw new Error('manifest'); return r.json(); }),
     fetch(PACK + 'poi.geojson').then(r => r.json()),
-    fetch(PACK + 'routing.json').then(r => r.json()),
+    fetch(PACK + 'routing.json.gz.b64').then(async r => {
+      const b64 = (await r.text()).trim();
+      const bin = atob(b64); const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+      return JSON.parse(await new Response(stream).text());
+    }),
     fetch(PACK + 'water.json').then(r => r.json()),
   ]);
   MANIFEST = manifest; ROUTING = routing; PLACES = routing.places || [];

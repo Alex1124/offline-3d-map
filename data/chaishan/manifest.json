@@ -80,7 +80,11 @@
   },
   "routing.json": {
    "bytes": 5566010,
-   "sha256": "dc07473e63519fec9147c98a5dd57cbc7c6efac6b4e8219b8e0cb3055f0514b7"
+   "sha256": "dc07473e63519fec9147c98a5dd57cbc7c6efac6b4e8219b8e0cb3055f0514b7",
+   "encodedPath": "routing.json.gz.b64",
+   "encodedBytes": 783868,
+   "encodedSha256": "da4ce563cc5b3844747561d7d241096bd74b494fd57fddae47bfe3ebbaf495df",
+   "encoding": "gzip+base64; bytes/sha256 refer to decoded routing.json"
   },
   "water.json": {
    "bytes": 6745,

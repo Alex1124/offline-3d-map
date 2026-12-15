@@ -12,7 +12,7 @@
 - `tiles/dem/{z}/{x}/{y}.png`：Terrarium DEM 圖磚 z12–15，共 77 檔
 - `basemap.geojson`：OSM 向量圖層（步道/道路/水系/綠地/軍事管制區）5,338 features
 - `poi.geojson`：三角點/測量點 34、通訊推估點 37、水源 30（已知 16 + 推估候選 14）、安全點 30
-- `routing.json`：真實路網 23,108 節點、26,264 邊、具名地點 71；軍事管制區內路段已排除
+- `routing.json.gz.b64`（gzip+base64 編碼，解碼後為 routing.json）：真實路網 23,108 節點、26,264 邊、具名地點 71；軍事管制區內路段已排除
 - `water.json`：水源模型狀態（validated=false）與點位
 - `manifest.json`：來源、授權、數量、每檔 SHA-256、限制說明
 
