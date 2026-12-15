@@ -1,0 +1,1 @@
+{"background_color": "#0a1a22", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "name": "離線 3D 地圖・柴山", "scope": "./", "short_name": "離線3D地圖", "start_url": "./index.html", "theme_color": "#0b3d33"}

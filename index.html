@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>離線 3D 地圖・柴山資料包</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src blob:; child-src blob:">
+<link href="vendor/maplibre-gl.css" rel="stylesheet">
+<style>
+:root{--panel:rgba(13,26,22,.92);--line:#2a4a3f;--ink:#eef6f0;--muted:#a9c4b6;--accent:#f2b33d;--danger:#ff6b5e}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden}
+body{font-family:"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:#0a1a22;-webkit-tap-highlight-color:transparent}
+#map{position:fixed;inset:0}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:10px;background:rgba(18,36,31,.88);color:var(--ink);padding:7px 10px;min-height:38px}
+button:active{transform:scale(.965)}
+button[aria-pressed="true"]{background:var(--accent);color:#241a05;font-weight:700}
+select,input,textarea{font:inherit;width:100%;min-height:40px;border-radius:10px;border:1px solid var(--line);background:#0e201a;color:var(--ink);padding:8px 10px;margin:4px 0 10px}
+textarea{min-height:110px}
+.topbar{position:fixed;top:max(env(safe-area-inset-top),8px);left:8px;right:8px;z-index:6;display:flex;gap:6px;align-items:center;pointer-events:none}
+.badge{pointer-events:auto;font-size:.74rem;padding:4px 10px;border-radius:999px;background:rgba(9,22,18,.78);border:1px solid var(--line);white-space:nowrap}
+.badge.off{border-color:var(--danger);color:#ffb3ab}
+.demo-note{pointer-events:auto;font-size:.72rem;color:#ffe1a8;background:rgba(42,33,16,.82);border:1px solid var(--accent);border-radius:999px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo-note button{min-height:0;padding:0 2px;border:0;background:none;color:inherit;font-size:.8rem}
+.maplibregl-ctrl-group{transform:scale(.82);transform-origin:top right;opacity:.92}
+.maplibregl-ctrl-attrib{font-size:10px;opacity:.75}
+.sidebtns{position:fixed;right:8px;top:170px;z-index:6;display:flex;flex-direction:column;gap:6px}
+.sidebtns button{width:44px;height:44px;padding:0;font-size:.8rem;background:rgba(9,22,18,.78);backdrop-filter:blur(4px)}
+#sosBtn{position:fixed;right:8px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:7;width:52px;height:52px;border-radius:50%;background:#8f241a;border-color:var(--danger);color:#fff;font-weight:800;font-size:.82rem}
+.toolbar{position:fixed;left:8px;right:8px;bottom:max(env(safe-area-inset-bottom),8px);z-index:7;display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.toolbar button{background:var(--panel);min-height:46px;font-size:.88rem}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--panel);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:8px 16px calc(70px + env(safe-area-inset-bottom));max-height:55dvh;overflow:auto;transform:translateY(105%);transition:transform .22s ease;backdrop-filter:blur(6px)}
+.sheet.open{transform:none}
+.sheet .handle{display:block;width:56px;height:22px;margin:0 auto 4px;border:0;background:none;position:relative}
+.sheet .handle::after{content:"";position:absolute;left:8px;right:8px;top:8px;height:5px;border-radius:99px;background:var(--muted)}
+.sheet h2{font-size:1rem;margin:10px 0 8px}
+.hint{color:var(--muted);font-size:.84rem;line-height:1.6}
+.row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.coords{white-space:pre-line;font-family:ui-monospace,Menlo,monospace;font-size:.88rem;line-height:1.65;background:#0e201a;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;word-break:break-all}
+.card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0;background:rgba(23,48,40,.9)}
+.card h3{margin:0 0 6px;font-size:.95rem}
+.primary{background:var(--accent);color:#241a05;font-weight:800;width:100%}
+.danger{background:#8f241a;border-color:var(--danger);color:#fff;font-weight:800;width:100%}
+.btnrow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+#poiCard{position:fixed;left:8px;right:72px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:7;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px;max-height:32dvh;overflow:auto}
+#poiCard h3{margin:0 28px 4px 0;font-size:.95rem}
+#poiClose{position:absolute;top:6px;right:6px;width:32px;height:32px;min-height:32px;padding:0;border-radius:50%}
+#poiCard .coords{border:0;background:none;padding:0;margin:0;font-size:.84rem}
+@media (prefers-reduced-motion:reduce){.sheet{transition:none}button:active{transform:none}}
+</style>
+</head>
+<body>
+<div id="map" aria-label="柴山 3D 地圖（離線資料包）"></div>
+<div class="topbar">
+  <span class="badge" id="netBadge">連線狀態偵測中</span>
+  <span class="demo-note" id="demoBanner">柴山資料包載入中 <button type="button" id="demoClose" aria-label="關閉提示">✕</button></span>
+</div>
+<div class="sidebtns">
+  <button type="button" id="locateBtn" aria-label="GPS 定位">定位</button>
+  <button type="button" id="tiltBtn" aria-label="切換 2D 3D">3D</button>
+</div>
+<button type="button" id="sosBtn">SOS</button>
+<div id="poiCard" hidden>
+  <button type="button" id="poiClose" aria-label="關閉點位資訊">✕</button>
+  <div id="poiInfo"></div>
+</div>
+<nav class="toolbar" aria-label="功能">
+  <button type="button" data-sheet="layersSheet" aria-pressed="false">圖層</button>
+  <button type="button" data-sheet="routeSheet" aria-pressed="false">路線</button>
+  <button type="button" data-sheet="sosSheet" aria-pressed="false">SOS</button>
+  <button type="button" data-sheet="offlineSheet" aria-pressed="false">離線</button>
+</nav>
+<section class="sheet" id="layersSheet" aria-label="圖層與定位">
+  <button type="button" class="handle" data-close aria-label="收合面板"></button>
+  <h2>圖層（柴山真實資料）</h2>
+  <div id="layerToggles"></div>
+  <h2>GPS 定位</h2>
+  <p class="hint">定位只在本機顯示與組裝 SOS，不外傳。</p>
+  <div class="coords" id="posInfo">尚未定位。按右側「定位」取得 WGS84 與 TWD97 座標及精度。</div>
+  <p class="hint">水源只顯示高／中／低分級，未經驗證，不顯示百分比，不可作為唯一飲水依據。</p>
+</section>
+<section class="sheet" id="routeSheet" aria-label="路線規劃">
+  <button type="button" class="handle" data-close aria-label="收合面板"></button>
+  <h2>路線規劃（OSM 真實路網）</h2>
+  <label>起點<select id="routeFrom"></select></label>
+  <label>終點<select id="routeTo"></select></label>
+  <button type="button" class="primary" id="planBtn">規劃路線</button>
+  <div id="routeResult" aria-live="polite"></div>
+  <h2>撤退路線</h2>
+  <label>目前位置（具名地點）<select id="retreatFrom"></select></label>
+  <button type="button" class="danger" id="retreatBtn">規劃撤退路線</button>
+  <div id="retreatResult" aria-live="polite"></div>
+</section>
+<section class="sheet" id="sosSheet" aria-label="SOS 求救">
+  <button type="button" class="handle" data-close aria-label="收合面板"></button>
+  <h2>SOS 求救訊息</h2>
+  <p class="hint">網頁無法自動撥號／傳簡訊，無訊號時傳不出。本頁組裝含座標訊息，由你確認送出；不內建緊急號碼，聯絡人自行設定、只存本機。</p>
+  <label>聯絡人名稱<input id="sosName" type="text" autocomplete="off"></label>
+  <label>聯絡人電話<input id="sosPhone" type="tel" autocomplete="off"></label>
+  <label>狀況<select id="sosSituation"><option>受傷無法行走</option><option>迷路</option><option>高山症不適</option><option>其他緊急狀況</option></select></label>
+  <label>人數<input id="sosPeople" type="text" inputmode="numeric" value="1"></label>
+  <button type="button" class="primary" id="sosBuildBtn">組裝求救訊息（帶入座標）</button>
+  <label>訊息內容<textarea id="sosText"></textarea></label>
+  <div class="btnrow">
+    <button type="button" class="danger" id="sosCallBtn">開啟撥號</button>
+    <button type="button" class="danger" id="sosSmsBtn">開啟簡訊</button>
+  </div>
+  <button type="button" id="sosCopyBtn" style="width:100%">複製訊息</button>
+  <p class="hint" id="sosHint" aria-live="polite"></p>
+</section>
+<section class="sheet" id="offlineSheet" aria-label="離線檢查">
+  <button type="button" class="handle" data-close aria-label="收合面板"></button>
+  <h2>離線檢查</h2>
+  <p class="hint">柴山資料包（底圖/DEM 圖磚 z12–15、OSM 步道與 POI）已打包於本機並納入離線快取；水源與通訊為推估未驗證，軍事管制區勿進入。</p>
+  <button type="button" class="primary" id="packCheckBtn">檢查離線狀態</button>
+  <div class="coords" id="packCheckResult">尚未檢查。</div>
+  <div class="coords" id="storageInfo">儲存用量：讀取中…</div>
+  <h2>出發前檢查清單</h2>
+  <div id="checklist"></div>
+</section>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+<script>
+document.getElementById('demoClose').addEventListener('click',function(){document.getElementById('demoBanner').style.display='none';});
+document.getElementById('poiClose').addEventListener('click',function(){document.getElementById('poiCard').hidden=true;});
+</script>
+</body>
+</html>
